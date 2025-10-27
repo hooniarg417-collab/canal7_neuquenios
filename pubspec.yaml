@@ -24,6 +24,7 @@ dependencies:
 
   flutter_local_notifications: ^19.5.0
   flutter_animate: ^4.5.2
+  flutter_launcher_icons: ^0.14.4
 
 dev_dependencies:
   flutter_test:
@@ -34,3 +35,8 @@ flutter:
   uses-material-design: true
   assets:
     - assets/images/
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/canal7.png"

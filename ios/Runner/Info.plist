@@ -2,10 +2,11 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<!-- 🏷️ Información general de la app -->
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Canal7 Neuquen</string>
+	<string>Canal 7 Neuquén</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -13,7 +14,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>canal7_neuquen</string>
+	<string>Canal 7 Neuquén</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -24,10 +25,14 @@
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+
+	<!-- 🎨 Pantalla de lanzamiento -->
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIMainStoryboardFile</key>
 	<string>Main</string>
+
+	<!-- 📱 Orientaciones soportadas -->
 	<key>UISupportedInterfaceOrientations</key>
 	<array>
 		<string>UIInterfaceOrientationPortrait</string>
@@ -41,9 +46,38 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+
+	<!-- ⚡ Performance -->
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+
+	<!-- 🌐 Permitir carga de contenido HTTP (streaming, APIs, etc.) -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+
+	<!-- 🎙️ Permisos para multimedia y ubicación -->
+	<key>NSCameraUsageDescription</key>
+	<string>Se necesita acceso a la cámara para transmisiones y contenido multimedia.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Se necesita acceso al micrófono para transmisiones en vivo.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Se necesita acceso a la galería para subir o compartir contenido.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Se puede usar la ubicación para mostrar contenido local o noticias cercanas.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Se necesita acceso a Bluetooth para manejar dispositivos de audio o periféricos.</string>
+
+	<!-- 🔧 Permitir vistas embebidas (webviews, video players, etc.) -->
+	<key>io.flutter.embedded_views_preview</key>
+	<true/>
+
+	<!-- 🧭 Compatibilidad con navegación y orientación dinámica -->
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
 </dict>
 </plist>

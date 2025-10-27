@@ -16,7 +16,7 @@
     <application
         android:name="${applicationName}"
         android:label="Canal 7 Neuquén"
-        android:icon="@mipmap/ic_canal7"
+        android:icon="@mipmap/ic_launcher"
         android:usesCleartextTraffic="true"
         android:requestLegacyExternalStorage="true">
 
